@@ -29,9 +29,9 @@ export const en = {
   home: {
     title: 'Habits — Ten seconds a day',
     description:
-      'A small, quiet habit tracker. Tap what you kept, close the app. No account, no server, no tracking. For iPhone and Android.',
+      'A small, quiet habit tracker. Tap what you did today, and you’re done. No account, no server, no tracking. For iPhone and Android.',
     h1: 'Ten seconds a day.',
-    lede: 'A small, quiet tracker for the few things you want to keep doing. Tap what you kept, close the app. Calm, honest statistics do the rest.',
+    lede: 'A small, quiet tracker for the few things you want to keep doing. Tap what you did today, and you’re done. Calm, honest statistics do the rest.',
 
     appStoreAlt: 'Download on the App Store',
     apkKicker: 'For Android',
@@ -44,8 +44,8 @@ export const en = {
       h2: 'A daily ritual, not a productivity tool.',
       cards: [
         {
-          title: 'Tap, then close.',
-          body: 'Open the app, tap the habits you kept today, and you’re done. Each tap fills the card with its colour.',
+          title: 'Tap, and you’re done.',
+          body: 'Open the app, tap the habits you did today, and that’s it. Each tap fills the card with its colour.',
         },
         {
           title: 'Honest statistics.',
@@ -63,7 +63,7 @@ export const en = {
       items: [
         {
           title: 'Today',
-          caption: 'Tick what you kept. Yesterday can still be changed.',
+          caption: 'Tick what you did. Yesterday can still be changed.',
           alt: 'Today: a week strip with coloured dots and four habit cards.',
         },
         {
@@ -131,9 +131,9 @@ export const en = {
           '<p>Yes, from a Habits export or a Daygraph backup. Use <strong>Settings › Import data</strong>, then choose whether to merge it with your current data or replace it.</p>',
       },
       {
-        q: 'I don’t get the daily reminder.',
+        q: 'I don’t get my reminders.',
         answerHtml:
-          '<p>Check that notifications are allowed for Habits in your phone’s settings. The reminder is also skipped on days when you’ve already ticked something.</p>',
+          '<p>Check that notifications are allowed for Habits in your phone’s settings. Reminders also stop for the day once there’s nothing left to do: the general ones (<strong>Settings › Reminders</strong>) when every habit is ticked, and a habit’s own reminders when that habit is ticked.</p>',
       },
       {
         q: 'How do I install it on Android?',

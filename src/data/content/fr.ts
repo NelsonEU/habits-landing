@@ -26,27 +26,27 @@ export const fr: Content = {
   home: {
     title: 'Habits — Dix secondes par jour',
     description:
-      'Un petit suivi d’habitudes tranquille. Coche ce que tu as tenu, referme l’app. Pas de compte, pas de serveur, pas de traçage. Pour iPhone et Android.',
+      'Un petit suivi d’habitudes tranquille. Appuie sur ce que tu as fait aujourd’hui, et c’est fini. Pas de compte, pas de serveur, pas de traçage. Pour iPhone et Android.',
     h1: 'Dix secondes par jour.',
-    lede: 'Un petit suivi tranquille pour les quelques choses que tu veux continuer à faire. Coche ce que tu as tenu, referme l’app. Des statistiques calmes et honnêtes font le reste.',
+    lede: 'Un petit suivi tranquille pour les quelques choses que tu veux continuer à faire. Appuie sur ce que tu as fait aujourd’hui, et c’est fini. Des statistiques calmes et honnêtes font le reste.',
 
     appStoreAlt: 'Télécharger dans l’App Store',
     apkKicker: 'Pour Android',
     apkLabel: 'Télécharger l’APK',
 
     heroImageAlt:
-      'L’écran Aujourd’hui : trois habitudes cochées, chaque carte remplie de sa couleur, une encore ouverte.',
+      'L’écran Aujourd’hui : trois habitudes faites, chaque carte remplie de sa couleur, une encore ouverte.',
 
     why: {
       h2: 'Un rituel quotidien, pas un outil de productivité.',
       cards: [
         {
-          title: 'Coche, puis referme.',
-          body: 'Ouvre l’app, coche les habitudes que tu as tenues aujourd’hui, et c’est fini. Chaque tap remplit la carte de sa couleur.',
+          title: 'Un geste, et c’est fini.',
+          body: 'Ouvre l’app, appuie sur les habitudes que tu as faites aujourd’hui, et c’est tout. Chaque appui remplit la carte de sa couleur.',
         },
         {
           title: 'Des statistiques honnêtes.',
-          body: 'Série en cours, record, progression mois par mois et les jours qui coincent. Pas de badges, pas de coach, pas de pression.',
+          body: 'Série en cours, record, progression mois par mois et les jours les plus durs. Pas de badges, pas de coach, pas de pression.',
         },
         {
           title: 'Tout reste sur ton téléphone.',
@@ -60,7 +60,7 @@ export const fr: Content = {
       items: [
         {
           title: 'Aujourd’hui',
-          caption: 'Coche ce que tu as tenu. Hier peut encore être modifié.',
+          caption: 'Valide ce que tu as fait. Hier peut encore être modifié.',
           alt: 'Aujourd’hui : une bande de la semaine avec des points colorés et quatre cartes d’habitudes.',
         },
         {
@@ -70,7 +70,7 @@ export const fr: Content = {
         },
         {
           title: 'Une habitude',
-          caption: 'Est-ce que je progresse ? Quels jours coincent ? Des réponses en toutes lettres.',
+          caption: 'Est-ce que je progresse ? Quels jours sont les plus durs ? Des réponses en toutes lettres.',
           alt: 'Une habitude en détail : barres mensuelles, comparaison annuelle et jours les plus difficiles.',
         },
       ],
@@ -130,9 +130,9 @@ export const fr: Content = {
           '<p>Oui, depuis un export de Habits ou une sauvegarde Daygraph. Passe par <strong>Réglages › Importer des données</strong>, puis choisis de le fusionner avec tes données actuelles ou de les remplacer.</p>',
       },
       {
-        q: 'Je ne reçois pas le rappel quotidien.',
+        q: 'Je ne reçois pas mes rappels.',
         answerHtml:
-          '<p>Vérifie que les notifications sont autorisées pour Habits dans les réglages de ton téléphone. Le rappel est aussi sauté les jours où tu as déjà coché quelque chose.</p>',
+          '<p>Vérifie que les notifications sont autorisées pour Habits dans les réglages de ton téléphone. Les rappels s’arrêtent aussi pour la journée quand il ne reste rien à faire : les rappels généraux (<strong>Réglages › Rappels</strong>) une fois toutes tes habitudes faites, et ceux d’une habitude une fois celle-ci faite.</p>',
       },
       {
         q: 'Comment l’installer sur Android ?',
@@ -163,7 +163,7 @@ export const fr: Content = {
         bodyHtml:
           '<ul>' +
           '<li>Les noms, les couleurs et l’ordre de tes habitudes.</li>' +
-          '<li>Les jours où tu as coché chacune d’elles.</li>' +
+          '<li>Les jours où tu as fait chacune d’elles.</li>' +
           '<li>Tes heures de rappel et tes réglages.</li>' +
           '</ul>' +
           '<p>Tout cela reste dans le stockage de l’app, sur ton appareil.</p>',

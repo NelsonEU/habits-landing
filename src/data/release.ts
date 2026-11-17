@@ -13,11 +13,11 @@ export const release = {
   /** App Store listing, e.g. https://apps.apple.com/app/id0000000000 */
   appStoreUrl: 'https://apps.apple.com/app/id6821026409',
   /** The APK's version — the `vX.Y.Z` tag that built it, and `version` in the app's package.json. */
-  version: '1.0.1',
+  version: '1.1.0',
   /** APK size in whole megabytes, as a bare number. */
   size: '61',
   /** SHA-256 of the exact file `apkUrl` serves. */
-  checksum: '1076fc9f3e270b1f29eaae55b009f0dd72f985bfefd181ee348572c11c71b479',
+  checksum: '1a5f9d5ef6c85c21f24b70b87e6177fb895d47a22b282ab9c35245b6749d3676',
 } as const;
 
 /** A value still in its `[PLACEHOLDER]` state: links to it are rendered inert. */
