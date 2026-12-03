@@ -29,7 +29,7 @@ export const en = {
   home: {
     title: 'Habits — Ten seconds a day',
     description:
-      'A small, quiet habit tracker. Tap what you did today, and you’re done. No account, no server, no tracking. For iPhone and Android.',
+      'A small, quiet habit tracker. Tap what you did today, and you’re done. No account, no server, no tracking. For iPhone, Apple Watch and Android.',
     h1: 'Ten seconds a day.',
     lede: 'A small, quiet tracker for the few things you want to keep doing. Tap what you did today, and you’re done. Calm, honest statistics do the rest.',
 
@@ -136,6 +136,11 @@ export const en = {
           '<p>Check that notifications are allowed for Habits in your phone’s settings. Reminders also stop for the day once there’s nothing left to do: the general ones (<strong>Settings › Reminders</strong>) when every habit is ticked, and a habit’s own reminders when that habit is ticked.</p>',
       },
       {
+        q: 'Does it work on Apple Watch?',
+        answerHtml:
+          '<p>Yes. The watch app shows today’s habits and their streaks: tap one to tick it, and the tick reaches your iPhone, even when the app is closed there. Habits are created and edited on the iPhone.</p>',
+      },
+      {
         q: 'How do I install it on Android?',
         answerHtml:
           '<p>Habits isn’t on Google Play. Download the APK from the <a href="/#android">home page</a> on your phone, allow your browser to install it, then open it. To update, install the new APK over the old one; your data stays.</p>',
@@ -153,7 +158,7 @@ export const en = {
     description:
       'Privacy policy of Habits: no account, no server, no analytics, no advertising. Your data stays on your phone.',
     h1: 'Privacy policy',
-    updated: 'Last updated 9 October 2026',
+    updated: 'Last updated 3 December 2026',
     short: {
       title: 'In short: Habits collects nothing.',
       body: 'No account, no server, no analytics, no advertising. Your data stays on your phone, and the developer has no access to it.',
@@ -167,7 +172,7 @@ export const en = {
           '<li>The days you ticked each one.</li>' +
           '<li>Your reminder times and settings.</li>' +
           '</ul>' +
-          '<p>All of it stays in the app’s storage on your device.</p>',
+          '<p>All of it stays in the app’s storage on your device. With the Apple Watch app, today’s habits are also copied to your paired watch, directly from your iPhone.</p>',
       },
       {
         h2: 'What leaves your phone',

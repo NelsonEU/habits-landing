@@ -26,7 +26,7 @@ export const fr: Content = {
   home: {
     title: 'Habits — Dix secondes par jour',
     description:
-      'Un petit suivi d’habitudes tranquille. Appuie sur ce que tu as fait aujourd’hui, et c’est fini. Pas de compte, pas de serveur, pas de traçage. Pour iPhone et Android.',
+      'Un petit suivi d’habitudes tranquille. Appuie sur ce que tu as fait aujourd’hui, et c’est fini. Pas de compte, pas de serveur, pas de traçage. Pour iPhone, Apple Watch et Android.',
     h1: 'Dix secondes par jour.',
     lede: 'Un petit suivi tranquille pour les quelques choses que tu veux continuer à faire. Appuie sur ce que tu as fait aujourd’hui, et c’est fini. Des statistiques calmes et honnêtes font le reste.',
 
@@ -135,6 +135,11 @@ export const fr: Content = {
           '<p>Vérifie que les notifications sont autorisées pour Habits dans les réglages de ton téléphone. Les rappels s’arrêtent aussi pour la journée quand il ne reste rien à faire : les rappels généraux (<strong>Réglages › Rappels</strong>) une fois toutes tes habitudes faites, et ceux d’une habitude une fois celle-ci faite.</p>',
       },
       {
+        q: 'Ça marche sur l’Apple Watch ?',
+        answerHtml:
+          '<p>Oui. L’app de la montre affiche les habitudes du jour et leurs séries : appuie sur l’une d’elles pour la valider, et la validation arrive sur ton iPhone, même quand l’app y est fermée. Les habitudes se créent et se modifient sur l’iPhone.</p>',
+      },
+      {
         q: 'Comment l’installer sur Android ?',
         answerHtml:
           '<p>Habits n’est pas sur Google Play. Télécharge l’APK depuis la <a href="/fr/#android">page d’accueil</a> sur ton téléphone, autorise ton navigateur à l’installer, puis ouvre-le. Pour mettre à jour, installe le nouvel APK par-dessus l’ancien ; tes données restent.</p>',
@@ -152,7 +157,7 @@ export const fr: Content = {
     description:
       'Politique de confidentialité de Habits : pas de compte, pas de serveur, pas de statistiques d’usage, pas de publicité. Tes données restent sur ton téléphone.',
     h1: 'Politique de confidentialité',
-    updated: 'Dernière mise à jour le 9 octobre 2026',
+    updated: 'Dernière mise à jour le 3 décembre 2026',
     short: {
       title: 'En bref : Habits ne collecte rien.',
       body: 'Pas de compte, pas de serveur, pas de statistiques d’usage, pas de publicité. Tes données restent sur ton téléphone, et le développeur n’y a pas accès.',
@@ -166,7 +171,7 @@ export const fr: Content = {
           '<li>Les jours où tu as fait chacune d’elles.</li>' +
           '<li>Tes heures de rappel et tes réglages.</li>' +
           '</ul>' +
-          '<p>Tout cela reste dans le stockage de l’app, sur ton appareil.</p>',
+          '<p>Tout cela reste dans le stockage de l’app, sur ton appareil. Avec l’app Apple Watch, les habitudes du jour sont aussi copiées sur ta montre jumelée, directement depuis ton iPhone.</p>',
       },
       {
         h2: 'Ce qui quitte ton téléphone',
